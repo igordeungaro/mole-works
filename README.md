@@ -525,3 +525,12 @@ These lovely people already did 🐱
 ## License
 
 Mole is open source under GPL-3.0; see [LICENSE](LICENSE). Any modified version you share must remain under the same license. If you fork Mole, please use a distinct name and credit Mole as the upstream source; see [TRADEMARK.md](TRADEMARK.md). [Mole for Mac](https://mole.fit) is a separate proprietary app, and Mole is here for the long run.
+
+---
+
+### Créditos e fonte original
+
+Este repositório é um fork de [tw93/Mole](https://github.com/tw93/Mole), criado e mantido pelos autores originais. Todo o crédito é deles.  
+Licença: GNU General Public License v3.0 (mantida sem alterações).
+
+**Fonte original:** https://github.com/tw93/Mole
